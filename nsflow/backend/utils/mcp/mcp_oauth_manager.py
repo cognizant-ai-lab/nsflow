@@ -459,7 +459,7 @@ class MCPOAuthManager:
         if flow.state:
             self._by_state.pop(flow.state, None)
 
-    def _flow_provider(  # pylint: disable=too-many-arguments  # independent optional OAuth knobs, keyword-only
+    def _flow_provider(
         self,
         flow: PendingFlow,
         scope: Optional[str],
@@ -497,7 +497,7 @@ class MCPOAuthManager:
             async with ClientSession(read, write) as session:
                 await session.initialize()
 
-    async def _run_oauth_flow(  # pylint: disable=too-many-arguments  # independent optional OAuth knobs, keyword-only
+    async def _run_oauth_flow(
         self,
         flow: PendingFlow,
         scope: Optional[str],
