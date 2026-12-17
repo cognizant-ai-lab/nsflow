@@ -14,7 +14,7 @@
   "dependencies": {
     "@babel/runtime": "^7.26.10",
     "@breezystack/lamejs": "^1.2.7",
-    "@cognizant-ai-lab/ui-common": "^1.11.0",
+    "@cognizant-ai-lab/ui-common": "^1.15.0",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
     "@mui/icons-material": "^9.3.1",
