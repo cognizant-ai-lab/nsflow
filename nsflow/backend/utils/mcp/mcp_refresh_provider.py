@@ -92,7 +92,7 @@ class SilentRefreshOAuthProvider(OAuthClientProvider):
     the stored (stale) token untouched for the caller to handle.
     """
 
-    def __init__(  # pylint: disable=too-many-arguments  # base-class args + independent optional knobs, keyword-only
+    def __init__(
         self,
         server_url: str,
         client_metadata: OAuthClientMetadata,

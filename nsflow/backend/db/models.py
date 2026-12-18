@@ -34,7 +34,7 @@ def _get_utc_now():
 
 
 # CRUSE (Context-Reactice User Experience) Models
-class Theme(Base):  # pylint: disable=too-few-public-methods  # SQLAlchemy ORM model
+class Theme(Base):
     """
     Represents a UI theme in the system.
     """
@@ -47,7 +47,7 @@ class Theme(Base):  # pylint: disable=too-few-public-methods  # SQLAlchemy ORM m
     updated_at = Column(DateTime, default=_get_utc_now, onupdate=_get_utc_now)
 
 
-class Thread(Base):  # pylint: disable=too-few-public-methods  # SQLAlchemy ORM model
+class Thread(Base):
     """
     Represents a chat thread/conversation in the system.
     Each thread contains multiple messages and is associated with an agent.
@@ -61,7 +61,7 @@ class Thread(Base):  # pylint: disable=too-few-public-methods  # SQLAlchemy ORM 
     updated_at = Column(DateTime, default=_get_utc_now, onupdate=_get_utc_now)
 
 
-class Message(Base):  # pylint: disable=too-few-public-methods  # SQLAlchemy ORM model
+class Message(Base):
     """
     Represents a message within a thread.
     Messages can contain optional widget definitions (as JSON) for dynamic UI rendering.

@@ -57,7 +57,7 @@ if NSS_DB_URL:
             cursor.execute("PRAGMA foreign_keys=ON")
             cursor.close()
 
-    NssSessionLocal = sessionmaker(bind=nss_engine, autocommit=False, autoflush=False)
+    NssSessionLocal = sessionmaker(bind=nss_engine, autocommit=False, autoflush=False)  # pylint: disable=invalid-name
 else:
     # module-level engine/session handles, not constants
     nss_engine = None  # pylint: disable=invalid-name

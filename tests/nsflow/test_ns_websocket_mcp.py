@@ -37,13 +37,13 @@ from unittest.mock import MagicMock
 import nsflow.backend.utils.agentutils.ns_websocket_utils as nw
 import nsflow.backend.utils.mcp.mcp_oauth_manager as om
 
-# pylint: disable=protected-access  # these aliases exercise private methods under test
+# pylint: disable=protected-access,invalid-name  # aliases of private methods under test, named like constants
 NORM = nw.NsWebsocketUtils._normalize_mcp_url
 
 
 REDACT = nw.NsWebsocketUtils.redact_sly_data_for_surface
 MERGE = nw.NsWebsocketUtils._merge_user_sly_data
-# pylint: enable=protected-access
+# pylint: enable=protected-access,invalid-name
 
 
 def _utils(agent_name="net"):
